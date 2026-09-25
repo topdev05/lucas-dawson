@@ -1,69 +1,174 @@
+import { ContactForm } from "@/components/ContactForm";
+import { Marquee } from "@/components/Marquee";
+import { ProjectCarousel } from "@/components/ProjectCarousel";
+import {
+  education,
+  experience,
+  highlights,
+  profile,
+  projects,
+  skillGroups,
+  stats,
+} from "@/content/site";
 import Image from "next/image";
+import Link from "next/link";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="portfolio-root">
+      <header className="hero">
+        <div className="hero-visual">
+          <div className="hero-glow" aria-hidden="true" />
+          <Image
+            className="hero-portrait"
+            src={profile.portrait}
+            alt={profile.portraitAlt}
+            width={864}
+            height={1152}
+            priority
+          />
+          <p className="hero-caption">{profile.location} · Studio portrait</p>
+        </div>
+        <div className="hero-copy">
+          <p className="eyebrow">
+            {profile.location} · {profile.yearsLabel} years
           </p>
+          <h1 className="hero-title">{profile.name}</h1>
+          <p className="hero-subtitle">{profile.summary}</p>
+          <div className="hero-actions">
+            <a className="action-button action-button--solid" href="#projects">
+              Explore Projects
+            </a>
+            <a className="action-button" href="#contact">
+              Start a Project
+            </a>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </header>
+
+      <Marquee />
+
+      <div className="portfolio-layout">
+        <section className="content-section" id="projects">
+          <ProjectCarousel projects={projects} />
+        </section>
+
+        <section className="content-section" id="highlights">
+          <h2 className="section-title">Highlights & Milestones</h2>
+          <p className="section-intro">
+            A practice based in Colombia, built across more than eight years of production software.
+          </p>
+          <div className="highlight-grid">
+            {highlights.map((item) => (
+              <article className="highlight-card" key={item.title}>
+                <h3 className="highlight-title">{item.title}</h3>
+                <p className="highlight-desc">{item.description}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="content-section" aria-label="Practice markers">
+          <div className="stat-grid">
+            {stats.map((stat) => (
+              <article className="stat-card" key={stat.label}>
+                <span className="stat-value">{stat.value}</span>
+                <span className="stat-label">{stat.label}</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="content-section" id="skills">
+          <h2 className="section-title">Skills & Capabilities</h2>
+          <p className="section-intro">
+            Full-stack engineering across the interface, the systems behind it, and the way a product gets shipped.
+          </p>
+          <div className="skills-layout">
+            {skillGroups.map((group) => (
+              <article className="skill-group" key={group.title}>
+                <h3>{group.title}</h3>
+                <ul>
+                  {group.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="content-section" id="experience">
+          <h2 className="section-title">Experience Timeline</h2>
+          <p className="section-intro">
+            Eight years and counting, organized as three chapters of the same practice.
+          </p>
+          <div className="timeline-layout">
+            {experience.map((item) => (
+              <article className="timeline-item" key={item.period}>
+                <p className="meta">
+                  {item.period} · {item.place}
+                </p>
+                <h3>{item.title}</h3>
+                <p>{item.summary}</p>
+              </article>
+            ))}
+          </div>
+          <div className="hero-actions" style={{ justifyContent: "center" }}>
+            <Link className="action-button" href="/experience">
+              Full timeline
+            </Link>
+            <Link className="action-button" href="/education">
+              Education
+            </Link>
+          </div>
+        </section>
+
+        <section className="content-section" id="education">
+          <h2 className="section-title">Education</h2>
+          <p className="section-intro">
+            A five-year university program in information technology — the academic base behind the practice.
+          </p>
+          <div className="timeline-layout">
+            {education.map((item) => (
+              <article className="timeline-item" key={item.title}>
+                <p className="meta">
+                  {item.period} · {item.place}
+                </p>
+                <h3>{item.title}</h3>
+                <p>{item.summary}</p>
+              </article>
+            ))}
+          </div>
+          <div className="hero-actions" style={{ justifyContent: "center" }}>
+            <Link className="action-button" href="/education">
+              Full education
+            </Link>
+            <Link className="action-button" href="/about">
+              About
+            </Link>
+          </div>
+        </section>
+
+        <section className="content-section" id="contact">
+          <div className="contact-layout">
+            <div>
+              <h2 className="section-title" style={{ textAlign: "left" }}>
+                Start a Project
+              </h2>
+              <p className="section-intro" style={{ textAlign: "left", marginLeft: 0 }}>
+                Ready to build? Share the scope and timeline so we can map the launch together.
+              </p>
+              <p className="highlight-desc">
+                {profile.name} · {profile.role}
+                <br />
+                {profile.location}
+              </p>
+            </div>
+            <ContactForm />
+          </div>
+        </section>
+      </div>
+    </main>
   );
 }
