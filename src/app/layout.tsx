@@ -10,7 +10,12 @@ const outfit = Outfit({
   display: "swap",
 });
 
+const siteUrl = new URL(
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://topdev05.github.io/lucas_portfolio",
+);
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl.origin),
   title: {
     default: `${profile.name} | Portfolio`,
     template: `%s | ${profile.name}`,

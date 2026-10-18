@@ -1,9 +1,11 @@
+import { siteHref } from "@/lib/siteHref";
+
 export const profile = {
   name: "Lucas Maestre Dauson",
   role: "Software Engineer · Product Developer",
   location: "Colombia",
   yearsLabel: "8+",
-  portrait: "/portrait.jpg",
+  portrait: siteHref("/portrait.jpg"),
   portraitAlt:
     "Professional studio portrait of Lucas Maestre Dauson in a black suit",
   summary:

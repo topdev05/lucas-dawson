@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { nav, profile } from "@/content/site";
+import { siteHref } from "@/lib/siteHref";
 
 export function Footer() {
   return (
@@ -12,14 +13,14 @@ export function Footer() {
             </Link>
             <p className="site-footer__tagline">{profile.role}</p>
           </div>
-          <a className="action-button" href="/#contact">
+          <a className="action-button" href={siteHref("/#contact")}>
             Start a Project
           </a>
         </div>
         <nav className="site-footer__nav" aria-label="Footer">
           {nav.map((item) =>
             item.href.startsWith("/#") ? (
-              <a key={item.label} href={item.href}>
+              <a key={item.label} href={siteHref(item.href)}>
                 {item.label}
               </a>
             ) : (

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav } from "@/content/site";
+import { siteHref } from "@/lib/siteHref";
 
 function isActive(pathname: string, href: string) {
   if (href === "/") return pathname === "/";
@@ -38,7 +39,7 @@ export function Nav() {
       <div className={`nav-links${open ? " is-open" : ""}`}>
         {nav.map((item) =>
           item.href.startsWith("/#") ? (
-            <a key={item.href} href={item.href}>
+            <a key={item.href} href={siteHref(item.href)}>
               {item.label}
             </a>
           ) : (
