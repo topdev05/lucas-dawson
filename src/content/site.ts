@@ -281,6 +281,195 @@ export const projects: Project[] = [
     style:
       "Soft luxury palette, editorial product imagery, delicate type hierarchy.",
   },
+  {
+    slug: "analytis",
+    index: "09",
+    title: "Analytis",
+    summary:
+      "Data analytics consultancy site for the Microsoft data stack, with interactive dashboard previews for Power BI, Fabric, Power Automate, and Power Apps.",
+    impact: "Complex data services explained through before-and-after product visuals.",
+    year: "2026",
+    role: "Team",
+    url: "https://analytis.com/",
+    tags: ["Next.js", "Data Viz", "Consulting"],
+    overview:
+      "Analytis is a data analytics consultancy for Power BI, Fabric, Copilot, Power Apps, and Power Automate. The site turns abstract services into live, animated before-and-after demos, then walks visitors through a seven-stage delivery pipeline, client results, and a booking path.",
+    responsibilities: [
+      "Build the interactive dashboard and before/after service demos",
+      "Structure the delivery pipeline, industries, and certifications sections",
+      "Wire the consultation booking and contact paths",
+    ],
+    approach: [
+      "Show the outcome (a live dashboard) before explaining the method.",
+      "Break a technical engagement into stages a buyer can scan.",
+      "Keep one clear call to action: book a call.",
+    ],
+    structure: ["Home", "Services", "Pipeline", "Industries", "Certifications", "FAQ", "Contact"],
+    style:
+      "Data-forward product aesthetic, animated charts, clean consultancy typography.",
+  },
+  {
+    slug: "weltra-crm",
+    index: "10",
+    title: "Weltra CRM",
+    summary:
+      "Marketing site for a WhatsApp CRM and sales system, with shared inbox, pipeline, broadcast, and automation demos in English and Arabic.",
+    impact: "A SaaS product story that moves visitors from demo to a free trial.",
+    year: "2026",
+    role: "Team",
+    url: "https://weltracrm.com/",
+    tags: ["Next.js", "SaaS", "i18n / RTL"],
+    overview:
+      "Weltra CRM is a WhatsApp CRM for growing sales teams, built on the official WhatsApp Business Platform. The site shows the product in action with an inbox and pipeline demo, industry-specific use cases, pricing, setup steps, and FAQs, with Arabic and English support.",
+    responsibilities: [
+      "Build the product demo sections: inbox, pipeline, and broadcasts",
+      "Implement pricing, plan toggle, and trial calls to action",
+      "Support right-to-left Arabic content alongside English",
+    ],
+    approach: [
+      "Lead with the product UI so the value is visible immediately.",
+      "Speak to each industry’s workflow: real estate, clinics, e-commerce, travel.",
+      "Make the free trial the single primary path.",
+    ],
+    structure: ["Home", "Industries", "Features", "How it works", "Pricing", "FAQ", "Contact"],
+    style:
+      "Modern SaaS layout, product-led visuals, clear pricing and trial calls to action.",
+  },
+  {
+    slug: "crownkonsult",
+    index: "11",
+    title: "Crownkonsult",
+    summary:
+      "Consultancy site for AI automation and CRM setup for small businesses in Wales, built around a clear four-step method.",
+    impact: "A service business explained simply, with a free consultation as the goal.",
+    year: "2025",
+    role: "Team",
+    url: "https://crownkonsult.co.uk/",
+    tags: ["WordPress", "Consulting", "Lead Gen"],
+    overview:
+      "Crownkonsult helps small businesses turn manual operations into structured, insight-led systems through CRM, automation, and reporting. The site presents its services, a Discover, Design, Deliver, Develop method, testimonials, a blog, and a free consultation request.",
+    responsibilities: [
+      "Structure services and the four-step method for quick scanning",
+      "Build the consultation and contact paths",
+      "Set up the blog and FAQ content sections",
+    ],
+    approach: [
+      "Explain the method in four short steps.",
+      "Answer common questions before they become objections.",
+      "Make the free 30-minute consultation easy to book.",
+    ],
+    structure: ["Home", "Services", "How we work", "Blog", "FAQ", "Contact"],
+    style:
+      "Professional consultancy look, clear step layout, trust-building testimonials.",
+  },
+  {
+    slug: "cis-agency",
+    index: "12",
+    title: "CIS Agency",
+    summary:
+      "Web design and marketing agency site in Michigan, featuring Wix development, templates, branding, social media, and featured client projects.",
+    impact: "Agency credibility through portfolio, numbers, and services in one page.",
+    year: "2024",
+    role: "Team",
+    url: "https://www.wearecis.com/",
+    tags: ["Wix", "Agency", "Branding"],
+    overview:
+      "CIS Agency is a Wix-focused web design agency serving small businesses, with services across website design, templates, branding, social media, graphic design, and online advertising. The site pairs featured projects and client reviews with clear contact details for its Michigan and Texas offices.",
+    responsibilities: [
+      "Present services and featured client projects",
+      "Highlight proof points such as clients, templates, and reviews",
+      "Provide clear contact paths for both office locations",
+    ],
+    approach: [
+      "Lead with the offer, then prove it with client work.",
+      "Keep services scannable for busy small-business owners.",
+      "Make every office easy to contact.",
+    ],
+    structure: ["Home", "Services", "Featured Projects", "Reviews", "Contact"],
+    style:
+      "Bright agency styling, project-led layout, bold service blocks.",
+  },
+  {
+    slug: "277-fifth-nomad",
+    index: "13",
+    title: "277 Fifth Avenue",
+    summary:
+      "Luxury real-estate site for a NoMad condominium tower in New York, with residences, amenities, neighborhood, and a live availability table.",
+    impact: "High-end property marketing with pricing and floor plans easy to reach.",
+    year: "2024",
+    role: "Team",
+    url: "https://277fifthnomad.com/",
+    tags: ["WordPress", "Real Estate", "Luxury"],
+    overview:
+      "277 Fifth Avenue is a residential tower in NoMad, designed by Rafael Viñoly with interiors by Jeffrey Beers International. The site presents the residences, finishes, amenities, and neighborhood, then lists available homes with price, exposure, and floor plans.",
+    responsibilities: [
+      "Present residences, kitchens, baths, and amenities with rich imagery",
+      "Build the availability table with pricing and floor plan links",
+      "Provide a sales contact path for buyers",
+    ],
+    approach: [
+      "Let architecture and photography carry the story.",
+      "Keep availability and pricing a single scroll away.",
+      "Use restrained type so the property stays the hero.",
+    ],
+    structure: ["Home", "Residences", "Amenities", "NoMad", "Availability", "Contact"],
+    style:
+      "Luxury editorial layout, large imagery, restrained typography.",
+  },
+  {
+    slug: "uniresa",
+    index: "14",
+    title: "Uniresa",
+    summary:
+      "Hotel and furnished-apartment booking platform for Cameroon, with verified listings, transparent prices, and last-minute weekend offers.",
+    impact: "Travellers go from search to booking in about two minutes.",
+    year: "2026",
+    role: "Team",
+    url: "https://www.uniresa.com/en",
+    tags: ["Next.js", "Booking", "Travel"],
+    overview:
+      "Uniresa lets travellers find hotels and furnished apartments across Cameroon, from Kribi’s beaches to Douala and Yaoundé. The site features verified listings, transparent prices, destination guides, last-minute offers, and an English and French experience.",
+    responsibilities: [
+      "Build the search and listing browsing experience",
+      "Present last-minute offers and destination guides",
+      "Support a bilingual interface",
+    ],
+    approach: [
+      "Put search and trust signals above the fold.",
+      "Show clear prices so visitors can decide quickly.",
+      "Keep booking short enough to finish on mobile.",
+    ],
+    structure: ["Home", "Search", "Listings", "Last-minute offers", "Destinations", "Contact"],
+    style:
+      "Clean travel marketplace, image-led listings, clear price presentation.",
+  },
+  {
+    slug: "hodi-stay",
+    index: "15",
+    title: "Hodi Stay",
+    summary:
+      "Conversational booking site for verified stays and local experiences across Africa, with an assistant that guides search, booking, and mobile-money payment.",
+    impact: "Booking and local help in one conversation instead of a search form.",
+    year: "2026",
+    role: "Team",
+    url: "https://hodistay.com/",
+    tags: ["Next.js", "AI Assistant", "Travel"],
+    overview:
+      "Hodi Stay helps travellers find places checked by a person, from a night in Kigali to a month-long stay. A chat assistant takes the request in writing or voice, suggests verified places, confirms dates with the host, and guides payment by mobile money or bank transfer, then helps with guides, drivers, and tours.",
+    responsibilities: [
+      "Build the conversational search and suggestion experience",
+      "Present the payment flow and cancellation conditions clearly",
+      "Create the host onboarding path for listing a place",
+    ],
+    approach: [
+      "Replace a long search form with one conversation.",
+      "Explain how payment and confirmation work before the user commits.",
+      "Make hosts feel supported by a real team.",
+    ],
+    structure: ["Home", "Places", "How it works", "Payments", "Host a place"],
+    style:
+      "Friendly conversational interface, warm travel imagery, simple step-by-step flow.",
+  },
 ];
 
 export const highlights = [
@@ -310,7 +499,7 @@ export const stats = [
   { value: "6+", label: "Years building software" },
   { value: "99.9%", label: "Uptime on core features" },
   { value: "35%+", label: "Faster response times" },
-  { value: "8", label: "Live client sites" },
+  { value: String(projects.length), label: "Live client sites" },
 ] as const;
 
 export const skillGroups = [
