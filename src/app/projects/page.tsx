@@ -4,7 +4,7 @@ import { projects } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Selected client website and product work by Lucas Maestre Dauson.",
+  description: "Selected client website and product work by Lucas Maestre Dawson.",
 };
 
 export default function ProjectsPage() {

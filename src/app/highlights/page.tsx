@@ -4,7 +4,7 @@ import { highlights, stats } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Highlights",
-  description: "Milestones from Lucas Maestre Dauson’s eight-year software practice in Colombia.",
+  description: "Highlights from Lucas Maestre Dawson’s 6+ years of software engineering.",
 };
 
 export default function HighlightsPage() {
@@ -13,7 +13,7 @@ export default function HighlightsPage() {
       <header className="page-hero">
         <p className="eyebrow">Highlights</p>
         <h1>What the years add up to.</h1>
-        <p>The markers of a practice that has stayed in production for more than eight years.</p>
+        <p>The markers of more than six years of full-time software engineering.</p>
       </header>
       <div className="stat-grid">
         {stats.map((stat) => (

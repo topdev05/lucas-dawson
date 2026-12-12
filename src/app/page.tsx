@@ -56,7 +56,7 @@ export default function HomePage() {
         <section className="content-section" id="highlights">
           <h2 className="section-title">Highlights & Milestones</h2>
           <p className="section-intro">
-            A practice based in Colombia, built across more than eight years of production software.
+            Results from more than six years of production software, based in Bogotá, Colombia.
           </p>
           <div className="highlight-grid">
             {highlights.map((item) => (
@@ -82,7 +82,7 @@ export default function HomePage() {
         <section className="content-section" id="skills">
           <h2 className="section-title">Skills & Capabilities</h2>
           <p className="section-intro">
-            Full-stack engineering across the interface, the systems behind it, and the way a product gets shipped.
+            Languages, frameworks, data, testing, and architecture used to ship full-stack products.
           </p>
           <div className="skills-layout">
             {skillGroups.map((group) => (
@@ -101,11 +101,11 @@ export default function HomePage() {
         <section className="content-section" id="experience">
           <h2 className="section-title">Experience Timeline</h2>
           <p className="section-intro">
-            Eight years and counting, organized as three chapters of the same practice.
+            Full-Stack Software Engineer at ServiceNow and Product Engineer at HubSpot.
           </p>
           <div className="timeline-layout">
             {experience.map((item) => (
-              <article className="timeline-item" key={item.period}>
+              <article className="timeline-item" key={item.period + item.place}>
                 <p className="meta">
                   {item.period} · {item.place}
                 </p>
@@ -127,7 +127,7 @@ export default function HomePage() {
         <section className="content-section" id="education">
           <h2 className="section-title">Education</h2>
           <p className="section-intro">
-            A five-year university program in information technology — the academic base behind the practice.
+            B.S. in Computer Science / Systems Engineering — the academic base behind the work.
           </p>
           <div className="timeline-layout">
             {education.map((item) => (
@@ -163,6 +163,10 @@ export default function HomePage() {
                 {profile.name} · {profile.role}
                 <br />
                 {profile.location}
+                <br />
+                <a href={`mailto:${profile.email}`}>{profile.email}</a>
+                <br />
+                <a href={`tel:${profile.phone.replace(/[^+\d]/g, "")}`}>{profile.phone}</a>
               </p>
             </div>
             <ContactForm />

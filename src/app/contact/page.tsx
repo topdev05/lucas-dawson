@@ -4,7 +4,7 @@ import { profile } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Start a project with Lucas Maestre Dauson.",
+  description: "Start a project with Lucas Maestre Dawson.",
 };
 
 export default function ContactPage() {
@@ -21,6 +21,10 @@ export default function ContactPage() {
             {profile.role}
             <br />
             {profile.location}
+            <br />
+            <a href={`mailto:${profile.email}`}>{profile.email}</a>
+            <br />
+            <a href={`tel:${profile.phone.replace(/[^+\d]/g, "")}`}>{profile.phone}</a>
           </p>
         </header>
         <ContactForm />

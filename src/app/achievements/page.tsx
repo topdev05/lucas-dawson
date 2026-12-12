@@ -3,7 +3,7 @@ import { achievements } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Achievements",
-  description: "Practice milestones for Lucas Maestre Dauson, software engineer in Colombia.",
+  description: "Measured results from Lucas Maestre Dawson, software engineer in Bogotá, Colombia.",
 };
 
 export default function AchievementsPage() {
@@ -13,8 +13,8 @@ export default function AchievementsPage() {
         <p className="eyebrow">Achievements</p>
         <h1>Measured by the work that stays.</h1>
         <p>
-          The record so far is time in production, a home base in Colombia, and the ability to hold a product from the
-          interface through the data.
+          The record so far: uptime, speed, and delivery results from ServiceNow and HubSpot, plus platform work that
+          holds a product together from the interface through the data.
         </p>
       </header>
       <div className="card-grid">

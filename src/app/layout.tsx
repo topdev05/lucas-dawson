@@ -11,7 +11,7 @@ const outfit = Outfit({
 });
 
 const siteUrl = new URL(
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://topdev05.github.io/lucas_portfolio",
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://topdev05.github.io/lucas-dawson",
 );
 
 export const metadata: Metadata = {

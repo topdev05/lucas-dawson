@@ -4,7 +4,7 @@ import { journey, profile } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Journey",
-  description: "The path of Lucas Maestre Dauson’s software practice, from the first production years to now.",
+  description: "The path of Lucas Maestre Dawson’s software career, from university to ServiceNow and HubSpot.",
 };
 
 export default function JourneyPage() {
@@ -12,10 +12,10 @@ export default function JourneyPage() {
     <main className="portfolio-layout page-main">
       <header className="page-hero">
         <p className="eyebrow">Journey</p>
-        <h1>Eight years, one practice.</h1>
+        <h1>Six years, one practice.</h1>
         <p>
-          A Colombian software engineer who has spent more than eight years learning in production and staying with the
-          work after launch.
+          A software engineer from Bogotá, Colombia, with more than six years of full-time experience delivering
+          products and staying with the work after launch.
         </p>
       </header>
       <div className="split">

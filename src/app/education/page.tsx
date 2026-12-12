@@ -5,7 +5,7 @@ import { education } from "@/content/site";
 export const metadata: Metadata = {
   title: "Education",
   description:
-    "Five-year university education in information technology — the academic foundation of Lucas Maestre Dauson’s software practice.",
+    "B.S. in Computer Science / Systems Engineering — the academic foundation of Lucas Maestre Dawson’s software work.",
 };
 
 export default function EducationPage() {
@@ -13,9 +13,9 @@ export default function EducationPage() {
     <main className="portfolio-layout page-main">
       <header className="page-hero">
         <p className="eyebrow">Education</p>
-        <h1>Five years in information technology.</h1>
+        <h1>Computer Science / Systems Engineering.</h1>
         <p>
-          A university IT program that shaped how systems are designed, data is handled, and software is kept reliable
+          A university degree that shaped how systems are designed, data is handled, and software is kept reliable
           after launch.
         </p>
       </header>

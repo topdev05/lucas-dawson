@@ -1,20 +1,22 @@
 import { siteHref } from "@/lib/siteHref";
 
 export const profile = {
-  name: "Lucas Maestre Dauson",
-  role: "Software Engineer · Product Developer",
-  location: "Colombia",
-  yearsLabel: "8+",
+  name: "Lucas Maestre Dawson",
+  role: "Software Engineer · Product Engineer",
+  location: "Bogotá, Colombia",
+  yearsLabel: "6+",
+  email: "maestrelucas2026@gmail.com",
+  phone: "+57 312-560-3670",
   portrait: siteHref("/portrait.jpg"),
   portraitAlt:
-    "Professional studio portrait of Lucas Maestre Dauson in a black suit",
+    "Professional studio portrait of Lucas Maestre Dawson in a black suit",
   summary:
-    "Software engineer and product developer with more than eight years building full-stack applications, product systems, and software that stays reliable after launch.",
+    "Software engineer with 6+ years of high-intensity, full-time experience delivering end-to-end web applications and digital products. Combines full-stack engineering with product strategy, user experience, architecture, and business optimization.",
   about: [
-    "Lucas Maestre Dauson is a software engineer and product developer based in Colombia. For more than eight years he has taken products from a rough idea to software people can actually use: the interface, the services behind it, and the data that keeps the system honest.",
-    "His foundation is a five-year university program in information technology. That academic base still shapes how he designs systems, reasons about data, and keeps software maintainable after launch.",
-    "The work is full-stack and product-minded. That means clear architecture, interfaces that stay calm under real use, and releases a team can keep shipping after the first launch.",
-    "Colombia is home. Collaboration is often remote, sometimes on site, and held to the same standard either way.",
+    "Lucas Maestre Dawson is a software engineer based in Bogotá, Colombia, with more than six years of full-time experience delivering end-to-end web applications and digital products.",
+    "He combines full-stack engineering expertise with product strategy, user experience, architecture, and business optimization. He builds scalable applications, designs APIs, improves performance and reliability, and uses AI-assisted workflows to accelerate development while keeping technical decisions aligned with product outcomes.",
+    "Recent work includes full-stack engineering at ServiceNow and product engineering at HubSpot: TypeScript, Next.js, Node.js, PostgreSQL, React, FastAPI, and AWS, shipped with automated tests and continuous delivery.",
+    "His foundation is a university degree in Computer Science / Systems Engineering, which still shapes how he designs systems, reasons about data, and keeps software maintainable after launch.",
   ],
 } as const;
 
@@ -26,7 +28,7 @@ export const nav = [
   { href: "/experience", label: "Experience" },
   { href: "/education", label: "Education" },
   { href: "/achievements", label: "Achievements" },
-  { href: "/certifications", label: "Certifications" },
+  { href: "/certifications", label: "Expertise" },
   { href: "/#contact", label: "Contact" },
 ] as const;
 
@@ -35,14 +37,14 @@ export const marquee = [
   "Full-Stack Development",
   "Product Engineering",
   "Next.js · React · TypeScript",
-  "Node.js · Python",
-  "API Design",
-  "PostgreSQL",
-  "Cloud Architecture",
-  "Design Systems",
-  "5-Year IT University",
-  "Based in Colombia",
-  "8+ Years Experience",
+  "Node.js · NestJS · FastAPI",
+  "REST · GraphQL · WebSockets",
+  "PostgreSQL · Redis · Prisma",
+  "AWS · Serverless · Microservices",
+  "AI-Assisted Workflows",
+  "B.S. Computer Science / Systems Engineering",
+  "Based in Bogotá, Colombia",
+  "6+ Years Experience",
 ] as const;
 
 export type Project = {
@@ -283,135 +285,156 @@ export const projects: Project[] = [
 
 export const highlights = [
   {
-    title: "Eight years in production",
+    title: "6+ years, full time",
     description:
-      "More than eight years building software that real people use, from the first version through the years that follow a launch.",
+      "More than six years of high-intensity, full-time work delivering end-to-end web applications and digital products.",
   },
   {
-    title: "Based in Colombia",
+    title: "ServiceNow & HubSpot",
     description:
-      "Colombian engineer working with teams near and far. The standard stays the same whether the work is remote or in the room.",
+      "Full-Stack Software Engineer at ServiceNow and Product Engineer at HubSpot, from core features to product strategy.",
   },
   {
-    title: "Full-stack ownership",
+    title: "Reliable and fast",
     description:
-      "Interface, API, and data treated as one product. The seams between them are part of the design, not an afterthought.",
+      "99.9% uptime on high-concurrency features, and API response times cut by more than 35% with Prisma and Redis caching.",
   },
   {
-    title: "Product engineering",
+    title: "AI-assisted workflows",
     description:
-      "A bias toward software a team can explain, ship, and keep. Architecture is there to make the next release easier.",
+      "Automation and LLM-based tooling that speed up debugging, refactoring, code review, and documentation.",
   },
 ] as const;
 
 export const stats = [
-  { value: "8+", label: "Years building software" },
-  { value: "5 yrs", label: "University IT education" },
+  { value: "6+", label: "Years building software" },
+  { value: "99.9%", label: "Uptime on core features" },
+  { value: "35%+", label: "Faster response times" },
   { value: "8", label: "Live client sites" },
-  { value: "CO", label: "Based in Colombia" },
 ] as const;
 
 export const skillGroups = [
   {
-    title: "Frontend & Interaction",
-    items: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Responsive interfaces",
-      "Design systems",
-    ],
+    title: "Languages",
+    items: ["TypeScript", "JavaScript (ES6+)", "Python", "Go", "SQL", "HTML5 / CSS3"],
   },
   {
-    title: "Systems & Cloud",
+    title: "Frontend",
+    items: ["React", "Next.js", "Tailwind CSS", "Redux Toolkit", "Zustand", "HTML5 / SASS"],
+  },
+  {
+    title: "Backend",
     items: [
       "Node.js",
-      "Python",
-      "PostgreSQL",
-      "API design",
-      "Cloud deployment",
+      "Express.js",
+      "NestJS",
+      "Python (FastAPI / Django)",
+      "RESTful APIs",
+      "GraphQL",
+      "WebSockets",
     ],
   },
   {
-    title: "Process & Product",
+    title: "Databases & Caching",
+    items: ["PostgreSQL", "MongoDB", "Redis", "Prisma ORM", "Supabase"],
+  },
+  {
+    title: "Testing & Quality",
+    items: ["Jest", "Cypress", "Playwright", "Postman"],
+  },
+  {
+    title: "Architecture & Methods",
     items: [
-      "Architecture",
-      "Product delivery",
-      "Performance",
-      "Technical writing",
-      "Collaboration",
+      "Microservices",
+      "Event-Driven Architecture",
+      "Serverless",
+      "Agile / Scrum",
+      "Product Analytics",
+      "AI-Assisted Workflows",
     ],
   },
 ] as const;
 
 export const services = [
   {
-    title: "Interactive product engineering",
+    title: "Full-stack engineering",
     description:
-      "Interfaces where the motion, the layout, and the task agree with each other.",
+      "Scalable applications, APIs, and data layers built end to end with TypeScript, Next.js, Node.js, and PostgreSQL.",
   },
   {
-    title: "Platform & architecture",
+    title: "Product engineering",
     description:
-      "Systems that stay understandable: services, data, and a path to production.",
+      "Turning user needs and product requirements into shipped solutions, with UX and architecture decisions tied to outcomes.",
   },
   {
-    title: "Delivery",
+    title: "Delivery & reliability",
     description:
-      "From a scoped idea to a launch, with the maintenance story included.",
+      "Automated tests, CI/CD pipelines, and performance work so releases ship daily and systems stay healthy.",
   },
 ] as const;
 
 export const experience = [
   {
-    period: "2023 — Present",
-    title: "Product engineering",
-    place: "Colombia",
+    period: "August 2023 — September 2026",
+    title: "Full-Stack Software Engineer",
+    place: "ServiceNow",
     summary:
-      "Senior stretch of an eight-year practice: shaping products, owning the stack from interface to data, and leaving systems that a team can keep.",
+      "Engineered and maintained core full-stack features with TypeScript, Next.js, Node.js, and PostgreSQL for high-concurrency user bases.",
     points: [
-      "Lead the shape of a product before the code spreads",
-      "Build full-stack features with a clear release path",
-      "Pay attention to performance, structure, and what happens after launch",
+      "Supported high-concurrency user bases with 99.9% uptime",
+      "Architected scalable RESTful and GraphQL APIs and optimized database queries with Prisma and Redis caching, reducing response times by over 35%",
+      "Took ownership of incident resolution, hotfixes, and continuous deployments for high-volume workloads and critical system operations",
+      "Implemented end-to-end test suites with Jest and Playwright, plus GitHub Actions CI/CD pipelines, moving release cycles from weeks to daily continuous delivery",
+      "Integrated AI workflows and automation scripts to accelerate debugging, code refactoring, and code review across the engineering team",
     ],
   },
   {
-    period: "2020 — 2023",
-    title: "Full-stack delivery",
-    place: "Colombia",
+    period: "July 2023 — August 2026",
+    title: "Product Engineer",
+    place: "HubSpot",
     summary:
-      "Years spent owning features end to end: screens, APIs, and the records behind them, for products that were already in people’s hands.",
+      "Bridged technical execution and business strategy by translating user needs and product requirements into solutions with React, Tailwind CSS, FastAPI, and AWS.",
     points: [
-      "Ship production features across the interface and the server",
-      "Connect products to the tools a business already uses",
-      "Turn rough operational work into software a team can run",
+      "Contributed to product discovery, feature scoping, and system design, advocating UX/UI and architecture choices that improved conversion metrics and user engagement",
+      "Designed modular, microservices-based backends and AWS Lambda serverless functions, lowering infrastructure costs while increasing throughput",
+      "Partnered with product managers and stakeholders to find bottlenecks and propose optimizations that improved development velocity and feature impact",
+      "Led technical refactoring that reduced technical debt by 30% and improved Web Vitals and frontend rendering performance",
+    ],
+  },
+] as const;
+
+export const engineeringProjects = [
+  {
+    title: "High-Throughput SaaS Analytics Platform",
+    role: "Lead Engineer",
+    stack: ["Next.js", "Tailwind CSS", "NestJS", "Redis", "PostgreSQL", "WebSockets"],
+    points: [
+      "Built an end-to-end analytical dashboard using Next.js, Tailwind CSS, Node.js (NestJS), Redis, and PostgreSQL",
+      "Implemented real-time data streaming with WebSockets and optimized aggregation queries to process more than 1M daily data points efficiently",
     ],
   },
   {
-    period: "2018 — 2020",
-    title: "Foundations",
-    place: "Colombia",
-    summary:
-      "The start of the practice. Learning in production: how an interface, a database, and a release fit together when someone is waiting on the result.",
+    title: "AI-Enhanced Workflow & Automation Suite",
+    role: "Developer & Architect",
+    stack: ["LLM APIs", "FastAPI", "TypeScript", "Docker"],
     points: [
-      "Build and maintain web software for real users",
-      "Learn the habits that keep a codebase readable",
-      "Treat every launch as the beginning of the work, not the end",
+      "Developed a developer productivity tool integrating LLM APIs, FastAPI, TypeScript, and Docker",
+      "Streamlined automated code quality assessments and documentation generation",
     ],
   },
 ] as const;
 
 export const education = [
   {
-    period: "5 years",
-    title: "Information Technology",
-    place: "University · Colombia",
+    period: "University",
+    title: "B.S. in Computer Science / Systems Engineering",
+    place: "Colombia",
     summary:
-      "A five-year university program focused on information technology: the foundations of software, systems, and data that support the professional practice that followed.",
+      "A five-year university program in computer science and systems engineering: the foundations of software, systems, and data behind the professional work that followed.",
     points: [
-      "Core training across software, systems, and IT fundamentals",
-      "Academic grounding for full-stack product work in production",
-      "A multi-year path that prepared the move from study into shipping software",
+      "Core training across software engineering, systems, and data",
+      "Academic grounding for full-stack and product engineering work",
+      "A multi-year path that led directly into shipping production software",
     ],
   },
 ] as const;
@@ -419,60 +442,66 @@ export const education = [
 export const journey = [
   {
     year: "Study",
-    title: "Five years in IT",
+    title: "Computer Science / Systems Engineering",
     description:
-      "A five-year university program in information technology in Colombia — the academic base behind the engineering work that came next.",
+      "A five-year university program, the academic base behind the engineering work that came next.",
   },
   {
-    year: "2018",
-    title: "The work begins",
+    year: "2023",
+    title: "ServiceNow and HubSpot",
     description:
-      "The first years of a practice that now spans more than eight years, building software in Colombia for people who needed it to work.",
+      "Started as a Product Engineer at HubSpot in July and as a Full-Stack Software Engineer at ServiceNow in August.",
   },
   {
-    year: "2021",
-    title: "Whole products",
+    year: "2023 — 2026",
+    title: "Reliability, speed, and delivery",
     description:
-      "The scope widened from pages to products: accounts, data, integrations, and the operational tools around them.",
-  },
-  {
-    year: "2024",
-    title: "A senior practice",
-    description:
-      "Architecture, delivery, and the quiet work of keeping a system healthy after the announcement is over.",
+      "99.9% uptime, API response times cut by over 35%, technical debt reduced by 30%, and release cycles moved from weeks to daily.",
   },
   {
     year: "2026",
     title: "A public home",
     description:
-      "This portfolio gathers the practice in one place: the portrait, the work, and a direct way to start a project.",
+      "This portfolio gathers the work in one place: the experience, the projects, and a direct way to get in touch.",
   },
 ] as const;
 
 export const achievements = [
   {
-    value: "8+",
+    value: "6+",
     label: "Years of professional software work",
     detail:
-      "A continuous practice building applications, product systems, and the tools around them.",
+      "Full-time delivery of end-to-end web applications and digital products.",
   },
   {
-    value: "5 yrs",
-    label: "University IT education",
+    value: "99.9%",
+    label: "Uptime on high-concurrency features",
     detail:
-      "A five-year information technology program that grounded the engineering practice that followed.",
+      "Core full-stack features at ServiceNow serving high-concurrency user bases.",
   },
   {
-    value: "Colombia",
-    label: "Rooted here, working beyond it",
+    value: "35%+",
+    label: "Faster API response times",
     detail:
-      "Based in Colombia, collaborating with teams that need a full-stack engineer who can own a problem through launch.",
+      "Achieved by optimizing database queries with Prisma and adding Redis caching.",
   },
   {
-    value: "Full stack",
-    label: "Interface, service, and data",
+    value: "30%",
+    label: "Technical debt reduced",
     detail:
-      "The achievement is not a single layer. It is being able to hold the product together across all three.",
+      "Led refactoring initiatives at HubSpot that also improved Web Vitals and frontend rendering performance.",
+  },
+  {
+    value: "1M+",
+    label: "Daily data points processed",
+    detail:
+      "Real-time analytics platform using WebSockets and optimized aggregation queries.",
+  },
+  {
+    value: "Daily",
+    label: "Continuous delivery",
+    detail:
+      "Jest and Playwright test suites plus GitHub Actions CI/CD moved release cycles from weeks to daily.",
   },
 ] as const;
 
@@ -480,22 +509,32 @@ export const certifications = [
   {
     title: "Full-stack web engineering",
     detail:
-      "Eight-plus years building production interfaces and the services behind them with React, Next.js, and TypeScript.",
+      "TypeScript, Next.js, React, Node.js, NestJS, and PostgreSQL used to build and maintain production features.",
   },
   {
     title: "API and data design",
     detail:
-      "Professional practice designing APIs and relational data so products can grow without a rewrite.",
+      "RESTful and GraphQL APIs, Prisma ORM, Redis caching, and query optimization so products can grow without a rewrite.",
   },
   {
-    title: "Product delivery",
+    title: "Testing and CI/CD",
     detail:
-      "Scoping, building, and launching software with the maintenance path included in the plan.",
+      "End-to-end suites with Jest, Cypress, and Playwright, and GitHub Actions pipelines for continuous delivery.",
   },
   {
-    title: "Interface systems",
+    title: "Cloud and architecture",
     detail:
-      "Design systems, responsive layout, and interaction work held to the same standard as the backend.",
+      "Microservices, event-driven design, and AWS Lambda serverless functions that lower costs and raise throughput.",
+  },
+  {
+    title: "Product engineering",
+    detail:
+      "Product discovery, feature scoping, and system design aligned with user needs and business outcomes.",
+  },
+  {
+    title: "AI-assisted development",
+    detail:
+      "LLM APIs, automation scripts, and AI workflows for debugging, refactoring, code review, and documentation.",
   },
 ] as const;
 
