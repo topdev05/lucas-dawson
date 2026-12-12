@@ -343,7 +343,7 @@ export const skillGroups = [
     items: ["Jest", "Cypress", "Playwright", "Postman"],
   },
   {
-    title: "Architecture & Methods",
+    title: "Architecture & Methodologies",
     items: [
       "Microservices",
       "Event-Driven Architecture",
@@ -426,11 +426,11 @@ export const engineeringProjects = [
 
 export const education = [
   {
-    period: "University",
+    period: "Bachelor of Science",
     title: "B.S. in Computer Science / Systems Engineering",
-    place: "Colombia",
+    place: "University",
     summary:
-      "A five-year university program in computer science and systems engineering: the foundations of software, systems, and data behind the professional work that followed.",
+      "A university degree in computer science and systems engineering: the foundations of software, systems, and data behind the professional work that followed.",
     points: [
       "Core training across software engineering, systems, and data",
       "Academic grounding for full-stack and product engineering work",
@@ -444,7 +444,7 @@ export const journey = [
     year: "Study",
     title: "Computer Science / Systems Engineering",
     description:
-      "A five-year university program, the academic base behind the engineering work that came next.",
+      "A B.S. degree, the academic base behind the engineering work that came next.",
   },
   {
     year: "2023",
